@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    tools:context=".StopwatchActivity">
+
+    <!-- Circular Timer Visual -->
+    <FrameLayout
+        android:id="@+id/timerCircle"
+        android:layout_centerInParent="true"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:background="@drawable/circle_glow"
+        android:elevation="8dp"
+        android:layout_marginBottom="40dp">
+
+        <TextView
+            android:id="@+id/tvTimer"
+            android:text="00:00:000"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <!-- Button Controls -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@id/timerCircle"
+        android:layout_centerHorizontal="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnStart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tint="#FFFFFF"
+            android:layout_margin="12dp"
+            android:src="@drawable/play_svgrepo_com"
+            android:contentDescription="Start"
+            android:backgroundTint="#00C853" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnPause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tint="#FFFFFF"
+            android:layout_margin="12dp"
+            android:src="@drawable/pause_svgrepo_com"
+            android:contentDescription="Pause"
+            android:backgroundTint="#FFAB00" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tint="#FFFFFF"
+            android:layout_margin="12dp"
+            android:src="@drawable/replay_svgrepo_com"
+            android:contentDescription="Reset"
+            android:backgroundTint="#D50000" />
+    </LinearLayout>
+
+    <!-- Back Floating Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:layout_marginEnd="339dp"
+        android:backgroundTint="#F9A825"
+        android:src="@drawable/replay_svgrepo_com"
+        android:tint="#FFFFFF" />
+</RelativeLayout>
